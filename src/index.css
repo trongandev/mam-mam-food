@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&family=Quicksand:wght@400;500;700&display=swap");
+@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
+
+@import "tailwindcss";
+@theme {
+    --font-heading: "SF Pro Display", sans-serif;
+    --font-body: "Quicksand", sans-serif;
+
+    --color-cute-pink: #ffb7b2;
+    --color-cute-pink-dark: #ff9e99;
+    --color-cute-yellow: #fff2cc;
+    --color-cute-mint: #e2f0cb;
+    --color-cute-blue: #c7ceea;
+    --color-cute-text: #5d5c61;
+
+    --animate-bounce-slow: bounce 3s infinite;
+    --animate-wiggle: wiggle 1s ease-in-out infinite;
+    --animate-pop: pop 0.3s ease-out forwards;
+    --animate-spin-slow: spin 3s linear infinite;
+}
+
+@keyframes wiggle {
+    0%,
+    100% {
+        transform: rotate(-3deg);
+    }
+    50% {
+        transform: rotate(3deg);
+    }
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
